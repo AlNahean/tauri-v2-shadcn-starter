@@ -1,0 +1,14 @@
+import React from "react";
+import { createRoot } from "react-dom/client";
+
+function App() {
+  return (
+    <div className="flex flex-col items-center justify-center min-h-screen bg-slate-900 text-white">
+      <h1 className="text-4xl font-bold mb-4">Hello Bun!</h1>
+      <p className="text-slate-400">Powered by Bun's native bundler and runtime.</p>
+    </div>
+  );
+}
+
+const root = createRoot(document.getElementById("root")!);
+root.render(<App />);

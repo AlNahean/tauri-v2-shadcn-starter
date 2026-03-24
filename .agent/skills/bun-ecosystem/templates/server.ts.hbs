@@ -1,0 +1,13 @@
+import index from "./index.html";
+
+Bun.serve({
+  routes: {
+    "/": index,
+    "/api/data": {
+      GET: (req) => Response.json({ status: "success" }),
+    },
+  },
+  development: {
+    hmr: true,
+  }
+});
